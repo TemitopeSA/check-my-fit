@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check my fit | Temitope Samuel Akinmoladun</title>
+<meta name="description" content="Paste a product role. Your own AI checks it against my track record and tells you what is missing.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="page.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+</head>
+<body>
+<header>
+  <p class="who">Temitope Samuel Akinmoladun, Product Manager</p>
+  <h1>Don't take my word for it. Have your AI check.</h1>
+  <p class="lede">Paste a product role. Your own AI compares it with my track record, cites the evidence, and says plainly what isn't there.</p>
+</header>
+<main>
+  <section class="ask" aria-label="Check a role">
+    <aiconnect-chat variant="inline" credit
+      heading="Check a role"
+      intro="Paste the job description, or ask about my work."
+      placeholder="Paste a job description"
+      suggestions='["What has he shipped for consumers?", "What evidence is there of user research?", "What does his record not show?"]'
+      tool-labels='{"search_record": "Searching the record", "score_fit": "Checking the evidence"}'
+      guards='{"maxInputLength": 15000}'></aiconnect-chat>
+    <p class="how">A requirement is marked as shown only if it cites an entry in the record. The page's code enforces that, not the AI. Answers run on your own AI account through AI Connect.</p>
+  </section>
+  <section class="ledger" aria-labelledby="ledger-title">
+    <section id="scorecard" class="scorecard" aria-live="polite" hidden></section>
+    <h2 id="ledger-title">The record</h2>
+    <p>This is everything the AI can use.</p>
+    <ul id="record"></ul>
+  </section>
+</main>
+<footer>
+  <a href="mailto:topkin4real@gmail.com">topkin4real@gmail.com</a>
+  <a href="https://www.linkedin.com/in/temitope-samuel-a-935656207/">LinkedIn</a>
+  <a href="https://temi-sa.vercel.app/">Portfolio</a>
+  <a href="https://github.com/TemitopeSA">GitHub</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+:root { --ink:#14231d; --soft:#52635b; --green:#1d5a4a; --line:#cbd6d0; --ground:#f3f6f4; --paper:#fff; --amber:#8a5a00; --red:#9b3324; color-scheme:light; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--ground); color:var(--ink); font:17px/1.55 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; }
+header, main, footer { max-width:1180px; margin:0 auto; padding-inline:24px; }
+header { padding-block:56px 36px; }
+.who { margin:0 0 18px; color:var(--green); }
+[hidden] { display:none !important; }
+h1 { margin:0; max-width:22ch; font-size:clamp(36px,5.6vw,66px); line-height:1.04; letter-spacing:-.022em; font-weight:600; text-wrap:balance; }
+.lede { max-width:56ch; margin:20px 0 0; font-size:20px; color:var(--soft); }
+main { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:48px; align-items:start; }
+.ask { position:sticky; top:20px; }
+aiconnect-chat { display:block; --aic-inline-height:min(680px, calc(100vh - 130px)); }
+.how { margin:12px 2px 0; font-size:15px; color:var(--soft); }
+h2 { margin:0; font-size:28px; letter-spacing:-.01em; }
+.ledger > p { margin:4px 0 0; color:var(--soft); }
+#record { list-style:none; margin:0; padding:0; }
+.employer { padding:30px 0 10px; border-bottom:2px solid var(--green); }
+.employer h3 { margin:0; font-size:20px; }
+.employer p { margin:0; font-size:15px; color:var(--soft); }
+.entry { padding:14px 0; border-bottom:1px solid var(--line); scroll-margin-top:24px; }
+.entry:target { background:#dcebe4; box-shadow:0 0 0 12px #dcebe4; }
+.entry h4 { margin:0 0 2px; font-size:17px; }
+.entry p { margin:0; font-size:16px; color:var(--soft); }
+.scorecard { margin:0 0 36px; font-size:15px; color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:8px; }
+.scorecard h2 { margin:0; padding:14px; font-size:20px; border-bottom:1px solid var(--line); }
+.scorecard ul { list-style:none; margin:0; padding:0; }
+.scorecard li { padding:12px 14px; border-bottom:1px solid var(--line); }
+.scorecard li:last-child { border:0; }
+.scorecard .top { display:flex; justify-content:space-between; gap:14px; }
+.scorecard p { margin:2px 0 4px; color:var(--soft); }
+.scorecard a { display:block; }
+.verdict { flex:none; font-weight:600; }
+.met .verdict { color:var(--green); } .partly .verdict { color:var(--amber); } .not_shown .verdict { color:var(--red); }
+a { color:var(--green); text-underline-offset:3px; }
+a:focus-visible { outline:3px solid var(--green); outline-offset:3px; }
+footer { display:flex; flex-wrap:wrap; gap:8px 24px; padding-block:48px; }
+@media (max-width:860px) { main { grid-template-columns:1fr; } .ask { position:static; } header { padding-block:32px 24px; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
